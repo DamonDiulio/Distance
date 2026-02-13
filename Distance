@@ -1,12 +1,12 @@
 #include <iostream>
 using namespace std;
 
-// variables
+// gallons, mpg in the town, and mpg on the highway
 int gallons = 20;
 int town = 23.5;
 int highway = 28.9;
 
-//code
+//calculates the distance in the town and the distance on the highway
 int main()
 { 
     cout << gallons*town << " miles Distance in town\n";
